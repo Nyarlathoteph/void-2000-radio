@@ -1,0 +1,41 @@
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&display=swap');
+
+:root{
+  --bg:#090909;
+  --fg:#e9e9e9;
+  --muted:#777;
+  --line:#292929;
+  --accent:#c8ff00;
+}
+*{box-sizing:border-box}
+html,body{margin:0;min-height:100%;background:var(--bg);color:var(--fg)}
+body{font-family:"IBM Plex Mono",monospace}
+.shell{max-width:1050px;margin:auto;padding:28px 32px 22px}
+header,footer{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--line);padding-bottom:16px}
+.brand{font-weight:600;letter-spacing:.08em}
+.status{font-size:11px;color:var(--muted)}
+.dot{display:inline-block;width:7px;height:7px;background:var(--accent);border-radius:50%;margin-right:7px}
+.hero{padding:110px 0 95px;border-bottom:1px solid var(--line)}
+.eyebrow,.label{font-size:10px;letter-spacing:.15em;color:var(--muted)}
+h1{font-size:clamp(52px,9vw,112px);line-height:.88;letter-spacing:-.07em;font-weight:500;margin:20px 0}
+.sub{color:var(--muted);font-size:14px}
+.player{display:grid;grid-template-columns:86px 1fr 80px;gap:24px;align-items:center;padding:28px 0;border-bottom:1px solid var(--line)}
+.play{width:72px;height:72px;border:1px solid var(--fg);background:none;color:var(--fg);font-size:22px;cursor:pointer}
+.play:hover{background:var(--fg);color:var(--bg)}
+.trackName{font-size:14px;margin:8px 0 12px}
+.meter{height:22px;display:flex;gap:3px;align-items:end}
+.meter i{display:block;width:5px;height:4px;background:var(--accent);animation:beat .8s infinite alternate}
+.meter i:nth-child(2){animation-delay:.1s}.meter i:nth-child(3){animation-delay:.25s}.meter i:nth-child(4){animation-delay:.4s}.meter i:nth-child(5){animation-delay:.15s}.meter i:nth-child(6){animation-delay:.35s}.meter i:nth-child(7){animation-delay:.05s}.meter i:nth-child(8){animation-delay:.3s}.meter i:nth-child(9){animation-delay:.2s}.meter i:nth-child(10){animation-delay:.45s}
+@keyframes beat{to{height:20px}}
+.time{text-align:right;color:var(--muted);font-size:12px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--line);margin-top:40px}
+.grid>div{background:var(--bg);padding:25px;min-height:145px}
+.grid p{font-size:13px;line-height:1.8;color:#aaa}
+footer{border-bottom:0;border-top:1px solid var(--line);margin-top:40px;padding-top:16px;color:#555;font-size:10px}
+@media(max-width:650px){
+  .shell{padding:20px}
+  .hero{padding:80px 0}
+  .player{grid-template-columns:72px 1fr}
+  .time{display:none}
+  .grid{grid-template-columns:1fr}
+}

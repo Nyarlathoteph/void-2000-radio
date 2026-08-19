@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>VOID/2000 — underground radio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="shell">
+    <header>
+      <div class="brand">VOID/2000</div>
+      <div class="status"><span class="dot"></span> LIVE / UNDERGROUND</div>
+    </header>
+
+    <section class="hero">
+      <div class="eyebrow">FM 00.00 — INTERNET RADIO</div>
+      <h1>noise from<br>another 2000.</h1>
+      <p class="sub">minimal. dirty. late night.</p>
+    </section>
+
+    <section class="player">
+      <button id="play" class="play" aria-label="Play radio">▶</button>
+      <div class="track">
+        <div class="label">NOW PLAYING</div>
+        <div id="trackName">SIGNAL / WAITING FOR STREAM</div>
+        <div class="meter"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+      </div>
+      <div class="time" id="clock">00:00</div>
+    </section>
+
+    <section class="grid">
+      <div>
+        <div class="label">FORMAT</div>
+        <p>post-punk / industrial / garage / weird electronic / 00s internet</p>
+      </div>
+      <div>
+        <div class="label">RULES</div>
+        <p>no ads<br>no charts<br>no requests<br>just the signal</p>
+      </div>
+    </section>
+
+    <footer>
+      <span>YEREVAN / WORLDWIDE</span>
+      <span>EST. 2000-ish</span>
+    </footer>
+  </main>
+
+  <audio id="radio" preload="none"></audio>
+  <script src="script.js"></script>
+</body>
+</html>
